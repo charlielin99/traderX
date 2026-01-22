@@ -294,7 +294,7 @@ Email help@finos.org to be added to the meeting invite directly, or find the mee
 
 ## License
 
-Copyright 2023 UBS, FINOS, Morgan Stanley
+Copyright 2023-2026 UBS, FINOS, Morgan Stanley
 
 Distributed under the [Apache License, Version 2.0](http://www.apache.org/licenses/LICENSE-2.0).
 
