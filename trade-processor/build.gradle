@@ -47,6 +47,7 @@ dependencies {
     implementation 'org.apache.commons:commons-lang3:3.18.0' // Latest version to fix CVE-2025-48924
 
     testImplementation 'org.springframework.boot:spring-boot-starter-test'
+    testImplementation 'org.mockito:mockito-junit-jupiter:5.14.2'
 }
 
 tasks.withType(Test).configureEach {

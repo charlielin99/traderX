@@ -19,7 +19,7 @@ const log = winston.createLogger({
 
 // command names
 const SUBSCRIBE = "subscribe";
-const UNSUBSCRIBE = "unusbscribe";
+const UNSUBSCRIBE = "unsubscribe";
 const PUBLISH = "publish";
 
 app.get('/', (req, res) => {
