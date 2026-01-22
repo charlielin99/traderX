@@ -2,6 +2,7 @@ const sockio = require("socket.io");
 const app = require('express')();
 const winston = require('winston');
 const http = require('http').createServer(app);
+const { SUBSCRIBE, UNSUBSCRIBE, PUBLISH } = require('./constants');
 
 const io = new sockio.Server(http, {
   cors: {
@@ -16,11 +17,6 @@ const log = winston.createLogger({
     new winston.transports.Console()
   ]
 });
-
-// command names
-const SUBSCRIBE = "subscribe";
-const UNSUBSCRIBE = "unusbscribe";
-const PUBLISH = "publish";
 
 app.get('/', (req, res) => {
   res.sendFile(__dirname + '/index.html');
